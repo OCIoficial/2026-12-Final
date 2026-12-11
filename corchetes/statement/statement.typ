@@ -38,7 +38,7 @@
 
 #inputDescription[
   La primera línea contiene tres enteros $N$, $K$ y $C$
-  ($2 <= N <= 200 thin 000$, $1 <= K <= N$, $1 <= C <= 10^15$): la cantidad de
+  ($2 <= N <= 2 dot.op 10^5$, $1 <= K <= N$, $1 <= C <= 10^15$): la cantidad de
   hojas, la cantidad de corchetes disponibles y la capacidad de cada corchete,
   respectivamente.
 
@@ -57,7 +57,7 @@
       $N <= 100$.
     ]
     #subtask(30)[
-      $N <= 5 thin 000$.
+      $N <= 5 dot.op 10^3$.
     ]
     #subtask(50)[
       Sin restricciones adicionales.
