@@ -47,7 +47,7 @@
 ]
 
 #outputDescription[
-  Imprime `YES` si es posible sujetar todas las hojas restantes usando a lo más
+  Imprime `SI` si es posible sujetar todas las hojas restantes usando a lo más
   $K$ corchetes. En caso contrario, imprime `NO`.
 ]
 
@@ -104,7 +104,7 @@
   Sin eliminar hojas hacen falta $4$ corchetes ($[1, 2]$, $[2, 3]$, $[3, 4]$ y
   $[4, 5]$), pero Amanda solo tiene $K = 2$. Si saca la hoja $3$ de grosor $5$,
   las cuatro hojas restantes suman $1 + 1 + 1 + 1 = 4 <= 6$, así que basta un
-  solo corchete y la respuesta es `YES`.
+  solo corchete y la respuesta es `SI`.
 
   #align(center)[
     #grid(
