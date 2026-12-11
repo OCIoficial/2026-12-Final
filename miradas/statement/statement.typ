@@ -17,10 +17,12 @@
 
   El escenario es una grilla de $R$ filas y $C$ columnas. En cada casilla hay
   a lo más un músico, y cada músico mira fijo hacia arriba, hacia abajo, hacia
-  la izquierda o hacia la derecha. Un músico ve en la dirección en que mira
-  hasta encontrar al primer músico o hasta llegar al borde del escenario. Como
-  todos los músicos de la OCI usan unos sombreros de lechuga gigantes,
-  cualquier músico tapa la vista, sin importar hacia dónde mire.
+  la izquierda o hacia la derecha.
+
+  Como todos los músicos de la OCI usan unos sombreros de lechuga gigantes,
+  cada músico ve únicamente al _primer_ músico que hay en la dirección en que
+  mira: su sombrero le tapa todo lo que hay más allá. Si no hay ningún músico
+  en esa dirección, no ve a nadie.
 
   Para ponerse de acuerdo en el tempo, dos músicos tienen que guiñarse un ojo,
   y eso solo pueden hacerlo si _se miran mutuamente_, es decir, si cada uno
